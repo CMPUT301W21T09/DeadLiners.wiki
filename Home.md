@@ -9,3 +9,5 @@ Welcome to the DeadLiners wiki!
 * [Object Oriented Analysis](https://github.com/CMPUT301W21T09/DeadLiners/wiki/Object-Oriented-Analysis)
 
 * [User Interface Mockup](https://github.com/CMPUT301W21T09/DeadLiners/wiki/User-Interface-Mockup)
+
+* [Storyboard Sequences](https://github.com/CMPUT301W21T09/DeadLiners/wiki/Storyboard-Sequences)
