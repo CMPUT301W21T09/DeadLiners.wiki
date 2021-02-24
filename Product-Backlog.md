@@ -1,3 +1,6 @@
+Total Story Point:105
+Point earnd:0
+
 # Format:
 
 User Story ID
