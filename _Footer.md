@@ -1,1 +1,1 @@
-# For the login or sign up page, we provide a new unused default username(eg. u001, u002...). If the user wants to 
+# For the login or sign-up page, we provide a new unused default username(eg. u001, u002...). If the user wants to load the data from the previews account, just type the previews username.
