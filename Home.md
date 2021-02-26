@@ -25,4 +25,4 @@ Welcome to the DeadLiners wiki!
 
 * [Storyboard Sequences](https://github.com/CMPUT301W21T09/DeadLiners/wiki/Storyboard-Sequences)
 
-Tools used:  Draw.io for UML and storyboard sequences, and MockPlus for UI Mockup.
+Tools used:  Draw.io for UML and storyboard sequences & MockPlus for UI Mockup.
