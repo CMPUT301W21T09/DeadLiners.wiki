@@ -1,1 +1,0 @@
-![](https://github.com/CMPUT301W21T09/DeadLiners/blob/main/mockup/barcode_add_trail.png)
