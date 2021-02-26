@@ -1,1 +1,0 @@
-![](https://github.com/CMPUT301W21T09/DeadLiners/blob/main/doc/CMPUT301_2021W_part2_UML.svg)
