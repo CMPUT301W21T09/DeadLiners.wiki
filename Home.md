@@ -2,7 +2,7 @@ Welcome to the DeadLiners wiki!
 ***
 **Team Member**
 
-*Haoyang-Lin
+* [Haoyang-Lin](https://github.com/Haoyang-Lin)
 
 
 ***
