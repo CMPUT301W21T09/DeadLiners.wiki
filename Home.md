@@ -2,8 +2,17 @@ Welcome to the DeadLiners wiki!
 ***
 **Team Member**
 
+* [3713uu3](https://github.com/3713uu3)
+
+* [Lepeng1024](https://github.com/Lepeng1024)
+
 * [Haoyang-Lin](https://github.com/Haoyang-Lin)
 
+* [Lildonk](https://github.com/Lildonk)
+
+* [simo-hh](https://github.com/simo-hh)
+
+* [Zhijian-Mei](https://github.com/Zhijian-Mei)
 
 ***
 **Part2**
