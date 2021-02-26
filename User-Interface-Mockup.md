@@ -1,1 +1,1 @@
-1
+![image](https://github.com/CMPUT301W21T09/DeadLiners/blob/main/mockup/QRcode_add_trail.png)
