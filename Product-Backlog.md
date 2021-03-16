@@ -1,6 +1,6 @@
-### Total Story Point:105
+### Total Story Point:111
 
-### Point earnd:0
+### Point earned:0
 
 # Format:
 
@@ -17,19 +17,19 @@ User Story ID
    * Owner can publish an experiment
    * 5
    * High
-   * Incomplete
+   * Complete
 
 ## US 01.02.01
    * Owner can unpublish an experiment
    * 5
    * High
-   * Incomplete
+   * Complete
 
 ## US 01.03.01
    * Owner can end an experiment
    * 5
    * High
-   * Incomplete
+   * Complete
 
 ## US 01.04.01
    * Owner or experimenter can subscribe to an experiment to participate in it
@@ -116,34 +116,40 @@ User Story ID
    * Owner or experimenter have a profile with a unique username and contact information
    * 5
    * High
-   * Incomplete
+   * Complete
 
 ## US 04.02.01
    * Owner or experimenter can edit the contact information
    * 5
    * High
-   * Incomplete
+   * Complete
 
 ## US 04.03.01
    * Owner or experimenter can retrieve and show the profile of a presented username
    * 5
    * Medium
-   * Incomplete
+   * Complete
+
+## US 04.03.01
+   * As an owner or experimenter, I do not want to log into my application using a username and password.
+   * 3
+   * Medium
+   * Complete
 
 # Searching
 ***
 
 ## US 05.01.01
    * Experimenter can search for all experiments that are available by a keyword
-   * 5
+   * 8
    * High
-   * Incomplete
+   * Complete
 
 ## US 05.02.01
-   * Experimenter can search for all experiments that are available by a keyword
+   * As an experimenter, I want search results to show each experiment with its description, owner username, and status.
    * 3
    * High
-   * Incomplete
+   * Complete
 
 # Location
 ***
