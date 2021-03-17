@@ -113,7 +113,7 @@ User Story ID
 ***
 
 ## US 04.01.01
-   * Owner or experimenter have a profile with a unique username and contact information
+   * Owner or experimenter has a profile with a unique uid and contact information
    * 5
    * High
    * Complete
@@ -131,7 +131,7 @@ User Story ID
    * Complete
 
 ## US 04.03.01
-   * As an owner or experimenter, I do not want to log into my application using a username and password.
+   * As an owner or experimenter, we do not require a password, only require the unique uid to identify them.
    * 3
    * Medium
    * Complete
