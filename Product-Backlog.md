@@ -1,6 +1,6 @@
 ### Total Story Point:111
 
-### Point earned:49
+### Point earned:59
 
 # Format:
 
@@ -74,19 +74,19 @@ User Story ID
    * Experimenter can ask a question about an experiment
    * 4
    * Low
-   * Incomplete
+   * Complete
 
 ## US 02.02.01
    * Experimenter or owner can ask to reply to questions about an experiment
    * 3
    * Low
-   * Incomplete
+   * Complete
 
 ## US 02.03.01
    * Experimenter or owner can browse questions and replies about an experiment
    * 3
    * Low
-   * Incomplete
+   * Complete
 
 # QR Codes
 ***
