@@ -1,6 +1,6 @@
 ### Total Story Point:111
 
-### Point earned:44
+### Point earned:49
 
 # Format:
 
@@ -95,7 +95,7 @@ User Story ID
    * Experimenter can generate QR codes
    * 5
    * Medium
-   * Incomplete
+   * Complete
 
 ## US 03.02.01
    * Experimenter can scan QR codes
