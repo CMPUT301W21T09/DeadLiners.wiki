@@ -1,1 +1,1 @@
-![](https://github.com/CMPUT301W21T09/DeadLiners/blob/main/mockup/Storyboard Sequences-Page-1.png)
+![](https://github.com/CMPUT301W21T09/DeadLiners/blob/main/mockup/Storyboard%20Sequences-Page-1.png)
