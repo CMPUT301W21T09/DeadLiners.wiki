@@ -130,7 +130,7 @@ User Story ID
    * Medium
    * Complete
 
-## US 04.03.01
+## US 04.04.01
    * As an owner or experimenter, we do not require a password, only require the unique uid to identify them.
    * 3
    * Medium
