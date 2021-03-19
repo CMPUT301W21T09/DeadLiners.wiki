@@ -1,1 +1,1 @@
-![](https://github.com/CMPUT301W21T09/DeadLiners/blob/main/mockup/Mockup%20(1).png)1
+![](https://github.com/CMPUT301W21T09/DeadLiners/blob/main/mockup/Mockup_p3.png)
