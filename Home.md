@@ -29,7 +29,3 @@ Tools used:  Draw.io for UML and storyboard sequences & MockPlus for UI Mockup.
 
 ***
 **Part3**
-*
-*
-*
-*
