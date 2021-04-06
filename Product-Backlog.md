@@ -1,6 +1,6 @@
 ### Total Story Point:111
 
-### Point earned:59
+### Point earned:69
 
 # Format:
 
@@ -35,13 +35,13 @@ User Story ID
    * Owner or experimenter can subscribe to an experiment to participate in it
    * 5
    * High
-   * Incomplete
+   * Complete
 
 ## US 01.05.01
    * Experimenter can execute trials for an experiment and upload them to the experiment
    * 5
    * High
-   * Incomplete
+   * Complete
 
 ## US 01.08.01
    * Owner can ignore certain experimenters results
