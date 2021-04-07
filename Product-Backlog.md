@@ -1,6 +1,6 @@
 ### Total Story Point:111
 
-### Point earned:69
+### Point earned:82
 
 # Format:
 
@@ -53,7 +53,7 @@ User Story ID
    * Owner or experimenter can observe statistics (quartiles, median, mean, stdev) about a current trials.
    * 3
    * Low
-   * Incomplete
+   * Complete
 
 ## US 01.06.01
    * Owner or experimenter can see histograms of the results of trials
@@ -158,7 +158,7 @@ User Story ID
    * Owner can specify a Geo-location is required or not for trials
    * 5
    * Low
-   * Incomplete
+   * Complete
 
 ## US 06.02.01
    * Experimenter can add Geo-location to experimental trials
@@ -170,7 +170,7 @@ User Story ID
    * Experimenter will be warned about geo-location trials
    * 5
    * Low
-   * Incomplete
+   * Complete
 
 ## US 06.04.01
    * Experimenter can see a map of geo-locations of a geo-location enabled expirement
