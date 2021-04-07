@@ -1,6 +1,6 @@
 ### Total Story Point:111
 
-### Point earned:82
+### Point earned:85
 
 # Format:
 
@@ -47,7 +47,7 @@ User Story ID
    * Owner can ignore certain experimenters results
    * 3
    * Low
-   * Incomplete
+   * Complete
 
 ## US 01.09.01
    * Owner or experimenter can observe statistics (quartiles, median, mean, stdev) about a current trials.
