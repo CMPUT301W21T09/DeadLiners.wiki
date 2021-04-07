@@ -48,3 +48,5 @@ Tools used:  Draw.io for UML and storyboard sequences & MockPlus for UI Mockup.
 * [User Interface Mockup](https://github.com/CMPUT301W21T09/DeadLiners/wiki/User-Interface-Mockup-part4)
 
 * [Storyboard Sequences](https://github.com/CMPUT301W21T09/DeadLiners/wiki/Storyboard-Sequences-part4)
+
+Tools used:  Draw.io for UML and storyboard sequences & MockPlus for UI Mockup.
