@@ -42,3 +42,9 @@ Tools used:  Draw.io for UML and storyboard sequences & MockPlus for UI Mockup.
 ***
 **Part4**
 * [Backlog](https://github.com/CMPUT301W21T09/DeadLiners/wiki/Product-Backlog)
+
+* [Object Oriented Analysis](https://github.com/CMPUT301W21T09/DeadLiners/wiki/Object-Oriented-Analysis-part4)
+
+* [User Interface Mockup](https://github.com/CMPUT301W21T09/DeadLiners/wiki/User-Interface-Mockup-part4)
+
+* [Storyboard Sequences](https://github.com/CMPUT301W21T09/DeadLiners/wiki/Storyboard-Sequences-part4)
