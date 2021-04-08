@@ -1,6 +1,6 @@
 ### Total Story Point:111
 
-### Point earned:85
+### Point earned:101
 
 # Format:
 
@@ -59,13 +59,13 @@ User Story ID
    * Owner or experimenter can see histograms of the results of trials
    * 3
    * Low
-   * Incomplete
+   * Complete
 
 ## US 01.07.01
    * Owner or experimenter can see plots of the results of trials over time
    * 3
    * Low
-   * Incomplete
+   * Complete
 
 # Questions
 ***
@@ -101,13 +101,13 @@ User Story ID
    * Experimenter can scan QR codes
    * 5
    * Medium
-   * Incomplete
+   * Complete
 
 ## US 03.03.01
    * Experimenter can register an arbitrary bar code
    * 5
    * Low
-   * Incomplete
+   * Complete
 
 # User profile
 ***
