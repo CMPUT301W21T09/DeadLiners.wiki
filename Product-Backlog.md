@@ -1,6 +1,6 @@
 ### Total Story Point:111
 
-### Point earned:101
+### Point earned:111
 
 # Format:
 
