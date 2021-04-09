@@ -164,7 +164,7 @@ User Story ID
    * Experimenter can add Geo-location to experimental trials
    * 5
    * Low
-   * Incomplete
+   * Complete
 
 ## US 06.03.01
    * Experimenter will be warned about geo-location trials
@@ -176,4 +176,4 @@ User Story ID
    * Experimenter can see a map of geo-locations of a geo-location enabled expirement
    * 5
    * Low
-   * Incomplete
+   * Complete
